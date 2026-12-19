@@ -4,7 +4,9 @@
 1. المعيار النهائي للواجهة الأمامية — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-STANDARD-v6-ccab1cca-baee9966.md>
 2. تقرير التصميم والتنفيذ بصيغة PDF — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-e4f3eb46.pdf>
 3. عقد جداول البيانات وقرار O15 — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DATATABLE-CONTRACT-O15-2026-12-18-d4ebfd14.md>
-
+4. مصالحة التناقضات الثلاثة بين المستندات، مع النسخة المعتمدة وهاشها وتطابق R71-R73 ونتيجة 357 زوجًا وجرد الجداول — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DOCS-RECONCILIATION-2026-12-19-8e4bbb68.md>
+5. مسار الخزينة الكامل وخطة تشغيل الاختبارات الأربعة عشر اليوم من غير لمس main — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-TREASURY-TESTS-WORKFLOW-2026-12-19-967bbce2.md>
+6. سجل عيوب واحد يغطي QA-AX03 وDEF-1 وDEF-2 وDEF-4 وDEF-5 وتزامن الخزينة — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DEFECT-REGISTER-2026-12-19-43149527.md>
 ## التصميم والواجهة
 - نسخة Markdown من تقرير التصميم والتنفيذ — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-d9fd07a8.md>
 - نتائج تدقيق الواجهة كما هي في الكود — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-AUDIT-2026-12-18-d7c0c54b.md>
