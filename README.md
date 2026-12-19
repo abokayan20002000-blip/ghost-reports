@@ -7,6 +7,7 @@
 4. مصالحة التناقضات الثلاثة بين المستندات، مع النسخة المعتمدة وهاشها وتطابق R71-R73 ونتيجة 357 زوجًا وجرد الجداول — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DOCS-RECONCILIATION-2026-12-19-8e4bbb68.md>
 5. مسار الخزينة الكامل وخطة تشغيل الاختبارات الأربعة عشر اليوم من غير لمس main — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-TREASURY-TESTS-WORKFLOW-2026-12-19-967bbce2.md>
 6. سجل عيوب واحد يغطي QA-AX03 وDEF-1 وDEF-2 وDEF-4 وDEF-5 وتزامن الخزينة — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DEFECT-REGISTER-2026-12-19-43149527.md>
+7. خطة التنفيذ الوحيدة من 12 مرحلة، مع البوابات والقرارين اللذين تنتظر حسمهما — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-EXECUTION-PLAN-2026-12-19-f823ec3a.md>
 ## التصميم والواجهة
 - نسخة Markdown من تقرير التصميم والتنفيذ — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-d9fd07a8.md>
 - نتائج تدقيق الواجهة كما هي في الكود — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-AUDIT-2026-12-18-d7c0c54b.md>
