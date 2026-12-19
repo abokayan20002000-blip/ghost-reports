@@ -9,6 +9,14 @@
 6. سجل عيوب واحد يغطي QA-AX03 وDEF-1 وDEF-2 وDEF-4 وDEF-5 وتزامن الخزينة — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DEFECT-REGISTER-2026-12-19-43149527.md>
 7. خطة التنفيذ الوحيدة من 12 مرحلة، مع البوابات والقرارين اللذين تنتظر حسمهما — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-EXECUTION-PLAN-2026-12-19-f823ec3a.md>
 8. المراجعة النهائية لعقد DataTable قبل التنفيذ: الفرز والبحث وإمكانية الوصول للأعمدة المنقولة إلى التفاصيل — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-O15-REVIEW-2026-12-19-7969ac0b.md>
+9. عقد DataTable — قرار O15، النسخة 2 (للتوقيع) — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DATATABLE-CONTRACT-O15-2026-12-19-v2-53950cfc.md>
+
+### أدلة PR #38
+
+ملفات ZIP ثنائية؛ نزّلها لفتحها.
+- نتائج تكامل SQL Server — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/pr38/ghost-pr38-artifact-sqlserver-integration-results-88539345.zip>
+- نتائج اختبارات الوحدة — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/pr38/ghost-pr38-artifact-unit-test-results-33863b6a.zip>
+- سجلات تشغيل SQL Server الكاملة، run 50531047984 — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/pr38/ghost-pr38-sqlserver-run-50531047984-logs-8b449c45.zip>
 ## التصميم والواجهة
 - نسخة Markdown من تقرير التصميم والتنفيذ — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-d9fd07a8.md>
 - نتائج تدقيق الواجهة كما هي في الكود — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-AUDIT-2026-12-18-d7c0c54b.md>
