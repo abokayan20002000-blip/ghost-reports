@@ -1,0 +1,18 @@
+# standard v5 -> v6 : every changed line, in one file
+# v5: GHOST-FRONTEND-STANDARD-v5-f1e02198.md  sha256 f1e02198273bb40a887301eb38ed36c55642fb0dc2793fd54f2d1ea030a502a2  42700 bytes  382 lines
+# v6: GHOST-FRONTEND-STANDARD-v6-ccab1cca.md  sha256 ccab1cca5f7490a62ae0955c538669f0c537c42f640585020c21c7033c7a0d15  42702 bytes  382 lines
+# 1 line changed, 0 added, 0 removed, in v5 numbering: 106 (R79). The rule text is untouched:
+# "at least 40° of hue or 1.5:1 of luminance" still reads exactly as it did; only the measured gap between
+# red and gold now states 41.2° instead of 40°. Every other one of the 382 lines is byte-identical.
+#
+--- GHOST-FRONTEND-STANDARD-v5-f1e02198.md	2026-12-19 04:43:23.999488779 +0200
++++ GHOST-FRONTEND-STANDARD-v6-ccab1cca.md	2026-12-19 04:47:04.563146297 +0200
+@@ -103,7 +103,7 @@
+ - **R76.** A container boundary (a card, a panel, a dialog) is identified by either a surface step of at least 1.05 plus a hairline of at least 1.20, or by a border of at least 3.0. Never by a shadow. The surface step carries the signal; the hairline exists to make the edge crisp at 1x. Cards and non-interactive containers keep a soft border. A control boundary is a separate job. `control-line` is the functional border for fields and for interactive elements that need to be distinguished from the background: text input, textarea, select, checkbox, radio, toggle track, segmented control, slider track, and an inline editable cell. It carries 3.0 against the ground it sits on, which is the same requirement R75 already places on form control outlines. `control-line` is never the default border for a card or a table row, and the soft-border exception is never used to reduce the clarity of a field or a button. Both thresholds are measured in both themes, and the darkest ground a token can land on decides its value.
+ - **R77.** Gold has two jobs and they are different colours. `brand-gold` (`#A68130` light, `#D2A858` dark) is the mark, the active nav indicator, the hero underline and figures at 20px and up. `action` (`#8A5A00` light, `#D2A858` dark) is every clickable word, link and text button. Body text is never brand gold: at 12-14px it measures 3.62 and fails.
+ - **R78.** States are four pairs, never a bare hex: `green/green-soft`, `warning/warning-soft`, `danger/danger-soft`, `info/info-soft`. A soft fill always carries ink text on it (never white, never the state colour as text on its own soft fill at 12px unless it clears 4.5).
+-- **R79.** Charts: at most four series, always in the order `chart-1 green`, `chart-2 danger`, `chart-3 info`, `chart-4 brand-gold`. Two adjacent series must differ by at least 40° of hue or 1.5:1 of luminance, so the chart survives greyscale and the common colour-vision deficiencies. Red and gold are 40° apart and must never be adjacent; the fixed order keeps them apart. Measured, light: green 5.61, red 5.83, blue 5.44, gold 3.62 against the card; dark: 7.84, 5.89, 7.26, 8.11.
++- **R79.** Charts: at most four series, always in the order `chart-1 green`, `chart-2 danger`, `chart-3 info`, `chart-4 brand-gold`. Two adjacent series must differ by at least 40° of hue or 1.5:1 of luminance, so the chart survives greyscale and the common colour-vision deficiencies. Red and gold are 41.2° apart and must never be adjacent; the fixed order keeps them apart. Measured, light: green 5.61, red 5.83, blue 5.44, gold 3.62 against the card; dark: 7.84, 5.89, 7.26, 8.11.
+ - **R80.** Dark is not an inversion. Surfaces are charcoal steps (`#0E0E0D` → `#171715` → `#20201D`), text is warm off-white, gold is the accent, and every pair is re-measured in dark rather than inherited. A light-theme value used in dark is a defect even when it looks acceptable.
+ 
+ ## 3. Tokens
