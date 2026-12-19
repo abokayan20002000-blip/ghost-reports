@@ -10,6 +10,7 @@
 7. خطة التنفيذ الوحيدة من 12 مرحلة، مع البوابات والقرارين اللذين تنتظر حسمهما — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-EXECUTION-PLAN-2026-12-19-f823ec3a.md>
 8. المراجعة النهائية لعقد DataTable قبل التنفيذ: الفرز والبحث وإمكانية الوصول للأعمدة المنقولة إلى التفاصيل — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-O15-REVIEW-2026-12-19-7969ac0b.md>
 9. عقد DataTable — قرار O15، النسخة 2 (للتوقيع) — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DATATABLE-CONTRACT-O15-2026-12-19-v2-53950cfc.md>
+10. تقرير الحالات التاريخية المتأثرة بـQA-AX03، مع استعلام قراءة فقط وتكلفة الحلول الثلاثة — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-QA-AX03-HISTORICAL-CASES-2026-12-19.md>
 
 ### أدلة PR #38
 
