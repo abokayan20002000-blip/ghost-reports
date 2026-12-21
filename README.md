@@ -5,7 +5,7 @@
 
 - التصميم المحدّث بعد قرارات 21 ديسمبر (النسخة الحالية، وتحل محل النسخ السابقة) — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-session-invoice-lifecycle-and-handover-design-2026-12-21-c2f382f1.md>
 
-- تصميم دورة حياة الجلسات والفواتير وتسليم الشيفت — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-session-invoice-lifecycle-and-handover-design-2026-12-21-386d4693.md>
+- النسخة السابقة (محفوظة للتاريخ، مستبدلة) — تصميم دورة حياة الجلسات والفواتير وتسليم الشيفت — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-session-invoice-lifecycle-and-handover-design-2026-12-21-386d4693.md>
 ## أهم ملفات المراجعة
 1. المعيار النهائي للواجهة الأمامية — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-STANDARD-v6-ccab1cca-baee9966.md>
 2. تقرير التصميم والتنفيذ بصيغة PDF — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-e4f3eb46.pdf>
