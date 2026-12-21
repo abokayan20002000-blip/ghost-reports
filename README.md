@@ -2,7 +2,7 @@
 
 ## الحالة الحالية — 21 ديسمبر 2026
 - تقرير حالة بناء الأمان المالي (GHOST 2.0 — Financial Safety Build, status report): البنود 1 إلى 8، مع البند 6 الذي أعاد مراجع مستقل فتحه، وقرارَي البند 8 المفتوحين — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-STATUS-2026-12-21-financial-safety-build-cec90a9d.md>
-
+- تصميم دورة حياة الجلسات والفواتير وتسليم الشيفت — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-session-invoice-lifecycle-and-handover-design-2026-12-21-386d4693.md>
 ## أهم ملفات المراجعة
 1. المعيار النهائي للواجهة الأمامية — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-FRONTEND-STANDARD-v6-ccab1cca-baee9966.md>
 2. تقرير التصميم والتنفيذ بصيغة PDF — <https://github.com/abokayan20002000-blip/ghost-reports/blob/main/reports/GHOST-DESIGN-IMPLEMENTATION-REPORT-2026-12-18-e4f3eb46.pdf>
